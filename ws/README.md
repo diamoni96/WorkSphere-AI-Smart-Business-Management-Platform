@@ -49,3 +49,5 @@ Private workspace per company with roles, attendance and tasks, rule-based alert
 The pitch video uses AI-generated animation and AI-generated voice. This is labelled in the video description. All characters, companies and data shown are fictional.
 
 ## License
+
+MIT. See `LICENSE`.
