@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><title>WorkSphere AI (prototype)</title></head>
+<body data-page="index.html">
+<main class="auth">
+  <section>
+    <span class="pill lime">Prototype for Aethermind 2026</span>
+    <h1>Your company's people, rules and paperwork in one <em>private</em> place<span class="dot">.</span></h1>
+    <p class="muted" style="max-width:46ch">WorkSphere AI helps small and medium businesses in Bangladesh track attendance and tasks, set their own rules, and check Bangla and English contracts before they sign.</p>
+    <ul class="points">
+      <li>Every company gets its own private workspace</li>
+      <li>Alerts come from rules, not guesses</li>
+      <li>Contract checks show where each answer came from</li>
+    </ul>
+  </section>
+  <section class="card">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-form="signin">Sign in</button>
+      <button class="tab" role="tab" aria-selected="false" data-form="signup">Create company</button>
+    </div>
+    <form id="signin">
+      <label class="f">Work email<input class="field" type="email" value="evan@evantextiles.example" autocomplete="off"></label>
+      <label class="f">Password<input class="field" type="password" value="demo-password" autocomplete="off"></label>
+      <label class="f">Sign in as
+        <select class="field"><option>Owner</option><option>Manager / HR</option><option>Team lead</option><option>Employee</option></select></label>
+      <button class="btn primary" type="submit">Sign in</button>
+    </form>
+    <form id="signup" hidden>
+      <label class="f">Company name<input class="field" type="text" value="Evan Textiles Ltd."></label>
+      <label class="f">Owner name<input class="field" type="text" value="Mr. Evan"></label>
+      <label class="f">Work email<input class="field" type="email" value="evan@evantextiles.example"></label>
+      <label class="f">Password<input class="field" type="password" value="demo-password"></label>
+      <button class="btn primary" type="submit">Create workspace</button>
+    </form>
+    <p class="muted" style="font-size:12.5px;margin-top:14px">Demo only. Nothing is saved or sent. All names and numbers are made up.</p>
+  </section>
+</main>
+<script src="assets/js/app.js"></script></body></html>

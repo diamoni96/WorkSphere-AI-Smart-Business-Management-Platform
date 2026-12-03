@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><title>Documents | WorkSphere AI (prototype)</title></head>
+<body data-page="documents.html">
+<div class="topbar"><a class="brand" href="dashboard.html">WorkSphere AI<span class="dot">.</span></a>
+<button class="btn small" id="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button></div>
+<div class="shell"><aside class="side" id="sidebar" aria-label="Sidebar"></aside><main class="main">
+<div class="page-head"><div><h1>Documents<span class="dot">.</span></h1>
+<p class="muted">Upload a contract in Bangla or English. See the risky parts and where each answer came from.</p></div>
+<button class="btn primary" data-toast="Upload opens here (demo only)">Upload document</button></div>
+
+<div class="notice" style="margin-bottom:20px">AI-assisted review, not legal advice. You make the final decision.</div>
+
+<div class="grid g-main" data-chat-scope>
+  <div class="stack">
+    <div class="card"><div class="row between" style="margin-bottom:12px"><h2 style="margin:0">Supplier contract, Ahmed Fabrics (fictional)</h2><span class="pill coral">1 risk found</span></div>
+      <div class="paper">
+        <h3>Section 7. Delivery</h3>
+        <p>7.1 The Manufacturer shall deliver the goods to the Buyer's warehouse on or before 15 January 2027.</p>
+        <p style="margin-top:8px">7.2 <mark id="clause" tabindex="0" role="button" aria-controls="clause-panel">If the Manufacturer delivers later than the agreed date, a penalty of one percent (1%) of the total order value shall be charged for each day of delay, up to a maximum of twenty-five percent (25%).</mark></p>
+        <p style="margin-top:8px">7.3 Delays caused by events outside the control of either party shall be reported in writing within three (3) days.</p>
+        <div class="pageno">Page 7 of 10</div></div>
+      <div id="clause-panel" class="card lime" style="margin-top:16px" hidden>
+        <h3>Why this clause needs your attention</h3>
+        <p style="margin:6px 0">A delay of 10 days would cost about 10% of the order, which is BDT 1,80,000 on this contract.</p>
+        <p class="bn" style="margin-bottom:6px">ডেলিভারিতে প্রতিদিন দেরি হলে মোট অর্ডার মূল্যের ১% জরিমানা, সর্বোচ্চ ২৫% পর্যন্ত।</p>
+        <p style="font-size:12.5px">Source: page 7, clause 7.2. Ask the buyer about a grace period before you sign.</p></div>
+      <p class="muted" style="font-size:12.5px;margin-top:10px">Click the highlighted clause to see the explanation.</p></div>
+
+    <div class="card"><h2>Ask this contract</h2>
+      <div class="chips" style="margin-bottom:12px"><button class="chip bn" data-ask="contract">এই চুক্তিতে কি কোনো অতিরিক্ত জরিমানা আছে?</button></div>
+      <div class="chat" data-chat style="min-height:120px"><div class="msg bot">Ask about this contract. Answers show the page and clause.</div></div></div>
+  </div>
+
+  <div class="stack">
+    <div class="card"><h2>Found in the contract</h2>
+      <div class="stack" style="gap:10px">
+        <div class="field-card"><b>Delivery date: 15 Jan 2027</b><div class="meter"><div class="bar"><i style="width:96%"></i></div>96% sure</div></div>
+        <div class="field-card"><b>Order value: BDT 18,00,000</b><div class="meter"><div class="bar"><i style="width:92%"></i></div>92% sure</div></div>
+        <div class="field-card"><b>Delay penalty: 1% a day, max 25%</b><div class="meter"><div class="bar"><i style="width:94%"></i></div>94% sure</div></div>
+        <div class="field-card review"><b>Payment terms: 90 days (check)</b><div class="meter"><div class="bar"><i class="coral" style="width:61%"></i></div>61% sure</div>
+          <span class="pill amber" style="margin-top:8px">Needs human review</span></div>
+      </div></div>
+    <div class="card"><h2>Your documents</h2>
+      <ul class="list">
+        <li><div>Supplier contract, Ahmed Fabrics<div class="meta">Uploaded today. 1 risk</div></div></li>
+        <li><div>Trade license 2026<div class="meta">Expires in 21 days</div></div></li>
+        <li><div>Tender notice, uniform supply<div class="meta">Deadline 18 Dec. 2 items missing</div></div></li>
+      </ul>
+      <div class="drop" style="margin-top:14px">Drop a Bangla or English PDF or scan here</div></div>
+  </div>
+</div>
+</main></div><script src="assets/js/app.js"></script></body></html>

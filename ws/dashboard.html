@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><title>Dashboard | WorkSphere AI (prototype)</title></head>
+<body data-page="dashboard.html">
+<div class="topbar"><a class="brand" href="dashboard.html">WorkSphere AI<span class="dot">.</span></a>
+<button class="btn small" id="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button></div>
+<div class="shell"><aside class="side" id="sidebar" aria-label="Sidebar"></aside><main class="main">
+<div class="page-head"><div><h1>Good morning, Mr. Evan<span class="dot">.</span></h1>
+<p class="muted">Sunday 6 December 2026. Here is what needs you today at Evan Textiles Ltd.</p></div>
+<button class="btn lime" data-toast="Weekly report ready (demo only)">Create weekly report</button></div>
+
+<div class="grid g4" style="margin-bottom:20px">
+  <div class="card stat"><b>3</b><span>Late today, out of 42 staff</span></div>
+  <div class="card stat coral"><b>5</b><span>Overdue tasks</span></div>
+  <div class="card stat lav"><b>2</b><span>Contracts to review</span></div>
+  <div class="card stat lime"><b>82%</b><span>Tasks finished on time this month</span></div>
+</div>
+
+<div class="grid g-main">
+  <div class="stack">
+    <div class="card"><h2>Alerts</h2>
+      <ul class="list">
+        <li><span class="sev high"></span><div>Rafi Ahmed checked in 12 minutes late (9:12 AM)<div class="meta">Rule: late after 9:10 AM. 8 minutes ago</div></div></li>
+        <li><span class="sev high"></span><div>Task overdue: Packing report, owner Nusrat Jahan<div class="meta">Rule: overdue after the deadline. Due 5 Dec</div></div></li>
+        <li><span class="sev mid"></span><div>Risky clause found in Supplier contract, page 7<div class="meta">Needs your review. <a href="documents.html">Open document</a></div></div></li>
+        <li><span class="sev low"></span><div>Trade license expires in 21 days<div class="meta">Renew before 27 Dec</div></div></li>
+      </ul></div>
+    <div class="card"><h2>Team progress this month</h2>
+      <div class="bars">
+        <div class="bar-row"><span>Quality</span><div class="bar"><i style="width:91%"></i></div><b>91%</b></div>
+        <div class="bar-row"><span>Cutting</span><div class="bar"><i style="width:88%"></i></div><b>88%</b></div>
+        <div class="bar-row"><span>Admin</span><div class="bar"><i style="width:85%"></i></div><b>85%</b></div>
+        <div class="bar-row"><span>Sewing</span><div class="bar"><i class="lav" style="width:79%"></i></div><b>79%</b></div>
+        <div class="bar-row"><span>Packing</span><div class="bar"><i class="coral" style="width:64%"></i></div><b>64%</b></div>
+      </div><p class="muted" style="margin-top:12px;font-size:13px">Share of tasks finished on time. Packing needs support.</p></div>
+  </div>
+  <div class="stack">
+    <div class="card lime"><h2>Suggested recognition</h2>
+      <p><b>Nusrat Jahan</b> from Quality</p>
+      <p style="margin:8px 0 12px;font-size:13.5px">96% of tasks on time, balanced workload, and approved leave days were not counted against her.</p>
+      <div class="row"><button class="btn small primary" data-toast="Recognition sent (demo only)">Accept</button>
+      <button class="btn small" data-toast="Choose from the team list (demo only)">Choose someone else</button></div>
+      <p style="font-size:12px;margin-top:10px">The system suggests. The owner decides.</p></div>
+    <div class="card"><h2>Attendance this week</h2>
+      <div class="week" role="img" aria-label="Staff present each day: Sunday 40, Monday 41, Tuesday 39, Wednesday 42, Thursday 40 out of 42">
+        <div><span>40</span><i style="height:86%"></i><span>Sun</span></div>
+        <div><span>41</span><i style="height:92%"></i><span>Mon</span></div>
+        <div><span>39</span><i style="height:80%"></i><span>Tue</span></div>
+        <div><span>42</span><i style="height:100%"></i><span>Wed</span></div>
+        <div><span>40</span><i style="height:86%"></i><span>Thu</span></div>
+      </div></div>
+  </div>
+</div>
+</main></div><script src="assets/js/app.js"></script></body></html>

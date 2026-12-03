@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><title>Tasks and teams | WorkSphere AI (prototype)</title></head>
+<body data-page="tasks.html">
+<div class="topbar"><a class="brand" href="dashboard.html">WorkSphere AI<span class="dot">.</span></a>
+<button class="btn small" id="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button></div>
+<div class="shell"><aside class="side" id="sidebar" aria-label="Sidebar"></aside><main class="main">
+<div class="page-head"><div><h1>Tasks and teams<span class="dot">.</span></h1>
+<p class="muted">Give work, watch deadlines, and see how each team is doing. Scores show their reasons.</p></div>
+<button class="btn primary" data-open="task-dlg">Assign task</button></div>
+
+<div class="board" style="margin-bottom:26px">
+  <div class="col"><h3>To do <span class="pill">3</span></h3>
+    <div class="task"><b>Prepare January fabric order</b>Sumaiya Akter<div class="meta">Due 10 Dec, high priority</div></div>
+    <div class="task"><b>Update size chart</b>Tanvir Hasan<div class="meta">Due 12 Dec, medium</div></div>
+    <div class="task late"><b>Packing report</b>Nusrat Jahan<div class="meta">Due 5 Dec, overdue by 1 day</div></div></div>
+  <div class="col"><h3>In progress <span class="pill">3</span></h3>
+    <div class="task"><b>Sewing line check</b>Shirin Sultana<div class="meta">Due 8 Dec, 60% done</div></div>
+    <div class="task late"><b>Fabric order check</b>Abdul Karim<div class="meta">Due 4 Dec, overdue by 2 days</div></div>
+    <div class="task"><b>Quality sample review</b>Mitu Rahman<div class="meta">Due 9 Dec, 30% done</div></div></div>
+  <div class="col"><h3>Done <span class="pill lime">2</span></h3>
+    <div class="task"><b>Machine maintenance log</b>Kamrul Hasan<div class="meta">Finished 2 Dec, on time</div></div>
+    <div class="task"><b>Supplier invoice entry</b>Sumaiya Akter<div class="meta">Finished 3 Dec, on time</div></div></div>
+</div>
+
+<h2 style="margin-bottom:12px">Team progress and suggested top contributor</h2>
+<div class="grid g3">
+  <div class="card"><h3>Quality</h3><p class="muted" style="font-size:13px;margin:4px 0 12px">Suggested: Nusrat Jahan</p>
+    <div class="bars">
+      <div class="bar-row"><span>On time</span><div class="bar"><i style="width:96%"></i></div><b>96%</b></div>
+      <div class="bar-row"><span>Workload</span><div class="bar"><i class="lav" style="width:70%"></i></div><b>70%</b></div>
+      <div class="bar-row"><span>Deadlines</span><div class="bar"><i class="lime" style="width:92%"></i></div><b>92%</b></div></div>
+    <p style="font-size:12.5px;margin-top:12px">Team score 91. Approved leave not counted.</p></div>
+  <div class="card"><h3>Cutting</h3><p class="muted" style="font-size:13px;margin:4px 0 12px">Suggested: Tanvir Hasan</p>
+    <div class="bars">
+      <div class="bar-row"><span>On time</span><div class="bar"><i style="width:90%"></i></div><b>90%</b></div>
+      <div class="bar-row"><span>Workload</span><div class="bar"><i class="lav" style="width:82%"></i></div><b>82%</b></div>
+      <div class="bar-row"><span>Deadlines</span><div class="bar"><i class="lime" style="width:86%"></i></div><b>86%</b></div></div>
+    <p style="font-size:12.5px;margin-top:12px">Team score 88. One person on approved leave.</p></div>
+  <div class="card lav"><h3>Packing</h3><p style="font-size:13px;margin:4px 0 12px">Needs support, not blame</p>
+    <div class="bars">
+      <div class="bar-row"><span>On time</span><div class="bar"><i class="coral" style="width:64%"></i></div><b>64%</b></div>
+      <div class="bar-row"><span>Workload</span><div class="bar"><i style="width:95%"></i></div><b>95%</b></div>
+      <div class="bar-row"><span>Deadlines</span><div class="bar"><i class="lime" style="width:58%"></i></div><b>58%</b></div></div>
+    <p style="font-size:12.5px;margin-top:12px">Seven open tasks and two people on leave. Consider moving work.</p></div>
+</div>
+<p class="muted" style="font-size:12.5px;margin-top:14px">Suggestions use task records only. The owner makes the final choice.</p>
+
+<dialog id="task-dlg"><form method="dialog" data-toast="Task assigned (demo only, nothing is stored)">
+  <h2>Assign task</h2>
+  <label class="f">Task title<input class="field" required></label>
+  <label class="f">Assign to<select class="field"><option>Nusrat Jahan</option><option>Tanvir Hasan</option><option>Shirin Sultana</option><option>Mitu Rahman</option></select></label>
+  <label class="f">Deadline<input class="field" type="date" required></label>
+  <label class="f">Priority<select class="field"><option>Medium</option><option>High</option><option>Low</option></select></label>
+  <div class="row"><button class="btn primary" type="submit">Assign task</button><button class="btn" type="button" data-close>Cancel</button></div>
+</form></dialog>
+</main></div><script src="assets/js/app.js"></script></body></html>

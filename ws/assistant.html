@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><title>Ask WorkSphere | WorkSphere AI (prototype)</title></head>
+<body data-page="assistant.html">
+<div class="topbar"><a class="brand" href="dashboard.html">WorkSphere AI<span class="dot">.</span></a>
+<button class="btn small" id="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button></div>
+<div class="shell"><aside class="side" id="sidebar" aria-label="Sidebar"></aside><main class="main">
+<div class="page-head"><div><h1>Ask WorkSphere<span class="dot">.</span></h1>
+<p class="muted">Ask about your own company in Bangla or English. Every answer shows its table and its source.</p></div>
+<span class="pill amber">Prototype: pre-written answers</span></div>
+
+<div class="card" data-chat-scope>
+  <div class="chips" style="margin-bottom:14px">
+    <button class="chip" data-ask="late">Who came late this month?</button>
+    <button class="chip bn" data-ask="bn">এই মাসে কে দেরিতে এসেছে?</button>
+    <button class="chip" data-ask="overdue">Which tasks are overdue?</button>
+    <button class="chip" data-ask="team">Which team made the most progress this week?</button>
+  </div>
+  <div class="chat" data-chat aria-live="polite">
+    <div class="msg bot">Hello Mr. Evan. I only look at Evan Textiles Ltd. data. Pick a question above or type your own.</div>
+  </div>
+  <form class="composer"><input class="field" placeholder="Type a question" aria-label="Type a question">
+    <button class="btn primary" type="submit">Send</button></form>
+</div>
+</main></div><script src="assets/js/app.js"></script></body></html>

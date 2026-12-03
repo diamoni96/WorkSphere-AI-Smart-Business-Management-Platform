@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><title>Employees and attendance | WorkSphere AI (prototype)</title></head>
+<body data-page="employees.html">
+<div class="topbar"><a class="brand" href="dashboard.html">WorkSphere AI<span class="dot">.</span></a>
+<button class="btn small" id="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button></div>
+<div class="shell"><aside class="side" id="sidebar" aria-label="Sidebar"></aside><main class="main">
+<div class="page-head"><div><h1>Employees and attendance<span class="dot">.</span></h1>
+<p class="muted">Everyone in your company, with today's check-in. Late means after 9:10 AM.</p></div>
+<button class="btn primary" data-open="add-dlg">Add employee</button></div>
+
+<div class="row" style="margin-bottom:16px">
+  <span class="pill lime">On time: 36</span><span class="pill coral">Late: 3</span>
+  <span class="pill lav">On approved leave: 2</span><span class="pill">Absent: 1</span>
+</div>
+
+<div class="card">
+  <div class="row" style="margin-bottom:14px">
+    <input class="field inline" id="search" type="search" placeholder="Search by name" aria-label="Search by name">
+    <select class="field inline" id="dept" aria-label="Filter by department">
+      <option value="all">All departments</option><option>Cutting</option><option>Sewing</option>
+      <option>Packing</option><option>Quality</option><option>Admin</option></select>
+  </div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Employee</th><th>Department</th><th>Role</th><th>Check-in today</th><th>Status</th><th>Late days (Nov)</th></tr></thead>
+    <tbody>
+      <tr data-name="Rafi Ahmed" data-dept="Cutting"><td>Rafi Ahmed</td><td>Cutting</td><td>Employee</td><td>9:12 AM</td><td><span class="pill coral">Late</span></td><td>5</td></tr>
+      <tr data-name="Nusrat Jahan" data-dept="Quality"><td>Nusrat Jahan</td><td>Quality</td><td>Team lead</td><td>8:52 AM</td><td><span class="pill lime">On time</span></td><td>0</td></tr>
+      <tr data-name="Tanvir Hasan" data-dept="Cutting"><td>Tanvir Hasan</td><td>Cutting</td><td>Team lead</td><td>8:58 AM</td><td><span class="pill lime">On time</span></td><td>1</td></tr>
+      <tr data-name="Sumaiya Akter" data-dept="Admin"><td>Sumaiya Akter</td><td>Admin</td><td>Manager / HR</td><td>8:49 AM</td><td><span class="pill lime">On time</span></td><td>0</td></tr>
+      <tr data-name="Imran Hossain" data-dept="Sewing"><td>Imran Hossain</td><td>Sewing</td><td>Employee</td><td>9:25 AM</td><td><span class="pill coral">Late</span></td><td>4</td></tr>
+      <tr data-name="Farhana Islam" data-dept="Packing"><td>Farhana Islam</td><td>Packing</td><td>Employee</td><td>-</td><td><span class="pill lav">Approved leave</span></td><td>0</td></tr>
+      <tr data-name="Kamrul Hasan" data-dept="Packing"><td>Kamrul Hasan</td><td>Packing</td><td>Employee</td><td>9:18 AM</td><td><span class="pill coral">Late</span></td><td>3</td></tr>
+      <tr data-name="Shirin Sultana" data-dept="Sewing"><td>Shirin Sultana</td><td>Sewing</td><td>Team lead</td><td>8:55 AM</td><td><span class="pill lime">On time</span></td><td>0</td></tr>
+      <tr data-name="Abdul Karim" data-dept="Admin"><td>Abdul Karim</td><td>Admin</td><td>Employee</td><td>-</td><td><span class="pill">Absent</span></td><td>2</td></tr>
+      <tr data-name="Mitu Rahman" data-dept="Quality"><td>Mitu Rahman</td><td>Quality</td><td>Employee</td><td>9:03 AM</td><td><span class="pill lime">On time</span></td><td>1</td></tr>
+    </tbody></table></div>
+  <p class="muted" style="font-size:12.5px;margin-top:10px">Showing 10 of 42 staff. All names are made up.</p>
+</div>
+
+<dialog id="add-dlg"><form method="dialog" data-toast="Employee added (demo only, nothing is stored)">
+  <h2>Add employee</h2>
+  <label class="f">Full name<input class="field" required></label>
+  <label class="f">Work email<input class="field" type="email" required></label>
+  <label class="f">Department<select class="field"><option>Cutting</option><option>Sewing</option><option>Packing</option><option>Quality</option><option>Admin</option></select></label>
+  <label class="f">Role<select class="field"><option>Employee</option><option>Team lead</option><option>Manager / HR</option></select></label>
+  <div class="row"><button class="btn primary" type="submit">Add employee</button><button class="btn" type="button" data-close>Cancel</button></div>
+</form></dialog>
+</main></div><script src="assets/js/app.js"></script></body></html>

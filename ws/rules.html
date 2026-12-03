@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><title>Rules and alerts | WorkSphere AI (prototype)</title></head>
+<body data-page="rules.html">
+<div class="topbar"><a class="brand" href="dashboard.html">WorkSphere AI<span class="dot">.</span></a>
+<button class="btn small" id="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button></div>
+<div class="shell"><aside class="side" id="sidebar" aria-label="Sidebar"></aside><main class="main">
+<div class="page-head"><div><h1>Rules and alerts<span class="dot">.</span></h1>
+<p class="muted">Write your own company rules. Code checks them every day, so an alert is never an AI guess.</p></div>
+<button class="btn primary" data-open="rule-dlg">Add rule</button></div>
+
+<div class="grid g2" style="margin-bottom:26px">
+  <div class="card"><h2>Company rules</h2>
+    <div class="rule"><div><b>Office starts at 9:00 AM</b><p>Late alert after 10 minutes (9:10 AM)</p></div><label class="switch"><input type="checkbox" checked aria-label="Office start rule"><span></span></label></div>
+    <div class="rule"><div><b>Every task needs a deadline</b><p>Block tasks without a due date</p></div><label class="switch"><input type="checkbox" checked aria-label="Deadline rule"><span></span></label></div>
+    <div class="rule"><div><b>Overdue task alert</b><p>Tell the manager and the owner</p></div><label class="switch"><input type="checkbox" checked aria-label="Overdue alert rule"><span></span></label></div>
+    <div class="rule"><div><b>Late three times in a month</b><p>Alert the manager (approved leave not counted)</p></div><label class="switch"><input type="checkbox" checked aria-label="Repeated late rule"><span></span></label></div>
+    <div class="rule"><div><b>Document expiry warning</b><p>30 days before a license or contract date</p></div><label class="switch"><input type="checkbox" aria-label="Expiry warning rule"><span></span></label></div></div>
+
+  <div class="card"><h2>Recent alerts</h2>
+    <ul class="list">
+      <li><span class="sev high"></span><div>Rafi Ahmed late, 9:12 AM<div class="meta">Rule: late after 9:10. Sent to Manager. Today</div></div></li>
+      <li><span class="sev high"></span><div>Packing report overdue<div class="meta">Rule: overdue task. Sent to Manager and Owner. Today</div></div></li>
+      <li><span class="sev mid"></span><div>Imran Hossain late for the 4th time<div class="meta">Rule: late three times. Sent to Manager. Yesterday</div></div></li>
+      <li><span class="sev low"></span><div>Trade license expires in 21 days<div class="meta">Rule: expiry warning. Sent to Owner. 2 days ago</div></div></li>
+    </ul></div>
+</div>
+
+<div class="card"><h2>Who can do what</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Permission</th><th>Owner</th><th>Manager / HR</th><th>Team lead</th><th>Employee</th></tr></thead>
+    <tbody>
+      <tr><td>See all company data</td><td>Yes</td><td>Yes</td><td>Own team</td><td>Own records</td></tr>
+      <tr><td>Add and remove employees</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+      <tr><td>Assign tasks</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Edit company rules</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
+      <tr><td>Upload and review contracts</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr>
+      <tr><td>Check in and apply for leave</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    </tbody></table></div></div>
+
+<dialog id="rule-dlg"><form method="dialog" data-toast="Rule added (demo only, nothing is stored)">
+  <h2>Add rule</h2>
+  <label class="f">When<select class="field"><option>An employee is late</option><option>A task is overdue</option><option>A document is about to expire</option></select></label>
+  <label class="f">After<input class="field" value="10 minutes"></label>
+  <label class="f">Then tell<select class="field"><option>Manager</option><option>Owner</option><option>Manager and owner</option></select></label>
+  <div class="row"><button class="btn primary" type="submit">Add rule</button><button class="btn" type="button" data-close>Cancel</button></div>
+</form></dialog>
+</main></div><script src="assets/js/app.js"></script></body></html>
