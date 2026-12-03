@@ -1,5 +1,7 @@
 # WorkSphere AI
 
+**Live demo (static prototype):** https://worksphere-ai-smart-business-manage-seven.vercel.app/
+
 AI operations and compliance platform for small and medium businesses in Bangladesh.
 Round 1 submission for **Aethermind 2026** (BRAC University Computer Club), category 2.5 Industry and Enterprise Automation.
 
@@ -37,11 +39,14 @@ Private workspace per company with roles, attendance and tasks, rule-based alert
 
 ## AI and outside tools used (Aethermind rule 7.2)
 
-- **Claude (Anthropic):** used to help write and design this mockup code, and to create the pitch video animations.
-- **Google Fonts** (Poppins, Hind Siliguri): loaded from fonts.googleapis.com for typography.
-- [Add any other AI tool, image or audio source here before submitting.]
+| Tool | Used for |
+|---|---|
+| **Claude (Anthropic)** | Helped write and design the mockup code, and created the animations and edit of the pitch video |
+| **ElevenLabs** | AI-generated voice-over for the pitch video |
+| **Google Fonts** (Poppins, Hind Siliguri) | Typography, loaded from fonts.googleapis.com |
+| **Vercel** | Hosting the live demo |
 
-Any image or video made fully by AI is labelled in the project video.
+The pitch video uses AI-generated animation and AI-generated voice. This is labelled in the video description. All characters, companies and data shown are fictional.
 
 ## License
 
