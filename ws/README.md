@@ -1,48 +1,67 @@
 # WorkSphere AI
 
-AI operations and compliance platform for small and medium businesses in Bangladesh.
-Round 1 submission for **Aethermind 2026** (BRAC University Computer Club), category 2.5 Industry and Enterprise Automation.
+**Live demo:** https://worksphere-ai-smart-business-manage-seven.vercel.app/
 
-**Team: Name Khuje Pai Nai** (SEU): Dia Moni, Mahmudur Rahman, Md Hasibul Mahee Chowdhury, Sadeun Nahar Nabila
+WorkSphere AI is a web platform for small and medium businesses in Bangladesh. A company gets its own private workspace where the owner can manage employees, attendance, tasks and company rules, and check Bangla and English contracts before signing them.
 
-## What this repository contains right now
+We built this for **Aethermind 2026** (BRAC University Computer Club) under category 2.5, Industry and Enterprise Automation.
 
-This is the **Round 1 static frontend mockup and documentation only**, as the rulebook allows before 11 December 2026, 12:00 PM.
+**Team Name Khuje Pai Nai (SEU)**
+Dia Moni, Mahmudur Rahman, Md Hasibul Mahee Chowdhury, Sadeun Nahar Nabila
 
-- Plain HTML, CSS and JavaScript. No framework, no build step.
-- All people, companies, numbers and contract text are **made up**.
-- Buttons and forms only show a message. Nothing is saved or sent.
-- The chat page shows **pre-written answers** for a few sample questions. It does not call any AI model or any API.
-- There is **no backend, no database, no API integration and no AI code** in this repository.
+## The problem
 
-## Screens
+Many small factories and offices still run attendance, tasks and contracts through paper registers, spreadsheets and chat apps. Owners find out about late staff, missed deadlines and risky contract clauses only after the damage is done.
 
-| File | Screen |
+## What we are building
+
+- A private workspace for every company, with roles such as owner, manager, team lead and employee
+- Attendance, tasks and deadlines in one place
+- Company rules that trigger alerts, checked by plain code rather than AI guesses
+- A chat assistant that answers questions about the company's own data and shows where each answer came from
+- Contract review in Bangla and English that highlights risky clauses, shows the source page, and sends unclear parts to a person for review
+
+WorkSphere AI is a helper, not a lawyer. The owner always makes the final decision.
+
+## What is in this repository today
+
+This repository holds the first-round **static mockup** and documentation. It shows how the product will look and flow.
+
+- Plain HTML, CSS and JavaScript, with no framework and no build step
+- All names, companies, numbers and contract text are made up
+- Buttons and forms only show a message, and nothing is saved or sent
+- The chat page shows pre-written answers to a few sample questions and does not call any AI model
+- There is no backend, database or AI code here yet
+
+## Pages
+
+| File | Page |
 |---|---|
 | `index.html` | Sign in and create company |
 | `dashboard.html` | Owner dashboard |
 | `employees.html` | Employees and attendance |
 | `tasks.html` | Task board and team progress |
-| `assistant.html` | Ask WorkSphere (sample questions) |
+| `assistant.html` | Ask WorkSphere |
 | `rules.html` | Company rules, alerts and roles |
-| `documents.html` | Contract review with highlighted clause |
+| `documents.html` | Contract review |
 
-## Run it locally
+To run it on your computer, open `index.html` in a browser.
 
-Open `index.html` in a browser. No install is needed.
+## What comes next
 
-## What we plan to build (10-day phase, 11 to 20 December 2026)
+The working product will be built in the December build phase: login and roles, a separate database space for each company, the rules engine and alerts, the assistant, and contract analysis. The plan is in `docs/architecture-plan.md`.
 
-Private workspace per company with roles, attendance and tasks, rule-based alerts, an assistant that answers from company data, and Bangla/English contract analysis with source citations. See `docs/architecture-plan.md`. This is a plan only and is not implemented yet.
+## Tools and AI we used
 
-## AI and outside tools used (Aethermind rule 7.2)
+| Tool | Used for |
+|---|---|
+| Claude (Anthropic) | Helped write and design the mockup code, and made the animations and edit of the pitch video |
+| ElevenLabs | AI voice-over for the pitch video |
+| Google Fonts | Poppins and Hind Siliguri typefaces |
+| Vercel | Hosting the live demo |
 
-- **Claude (Anthropic):** used to help write and design this mockup code, and to create the pitch video animations.
-- **Google Fonts** (Poppins, Hind Siliguri): loaded from fonts.googleapis.com for typography.
-- [Add any other AI tool, image or audio source here before submitting.]
-
-Any image or video made fully by AI is labelled in the project video.
+The video uses AI-made animation and voice. Everything shown in it is fictional.
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See the `LICENSE` file.
